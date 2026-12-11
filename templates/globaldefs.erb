@@ -141,6 +141,8 @@ global_defs {
   <%-     if @lvs_sync_daemon.has_key?(key) %> <%= key %> <%= @lvs_sync_daemon[key] -%><% end -%>
   <%-   end %>
   <%- end -%>
-
+  <%- if @json_version -%>
+  json_version <%= @json_version %>
+  <%- end -%>
 }
 

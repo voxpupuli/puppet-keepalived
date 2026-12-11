@@ -746,6 +746,21 @@ describe 'keepalived::global_defs', type: :class do
             )
         }
       end
+
+      describe 'with parameter json_version: 2' do
+        let(:params) do
+          {
+            json_version: 2,
+          }
+        end
+
+        it {
+          is_expected.to \
+            contain_concat__fragment('keepalived.conf_globaldefs').with(
+              'content' => %r{json_version 2$},
+            )
+        }
+      end
     end
   end
 end

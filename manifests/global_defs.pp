@@ -92,6 +92,8 @@
 # @param umask Set the umask option for files created by keepalived,
 #   either as a numeric value (e.g. '0022') or symbolic bits (e.g. 'IWGRP | IWOTH').
 #
+# @param json_version version of the json generated when receive JSON signal
+#
 class keepalived::global_defs (
   $notification_email                                                 = undef,
   $notification_email_from                                            = undef,
@@ -138,6 +140,7 @@ class keepalived::global_defs (
   $snmp_socket                                                        = 'unix:/var/agentx/master',
   Optional[Keepalived::Global_defs::Lvs_sync_daemon] $lvs_sync_daemon = undef,
   Optional[String[1]] $umask                                          = undef,
+  Optional[Integer[1,2]] $json_version                                = undef,
 ) {
   concat::fragment { 'keepalived.conf_globaldefs':
     target  => "${keepalived::config_dir}/keepalived.conf",

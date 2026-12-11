@@ -364,6 +364,7 @@ The following parameters are available in the `keepalived::global_defs` class:
 * [`vrrp_notify_fifo_script`](#-keepalived--global_defs--vrrp_notify_fifo_script)
 * [`lvs_sync_daemon`](#-keepalived--global_defs--lvs_sync_daemon)
 * [`umask`](#-keepalived--global_defs--umask)
+* [`json_version`](#-keepalived--global_defs--json_version)
 
 ##### <a name="-keepalived--global_defs--notification_email"></a>`notification_email`
 
@@ -723,6 +724,14 @@ Data type: `Optional[String[1]]`
 
 Set the umask option for files created by keepalived,
 either as a numeric value (e.g. '0022') or symbolic bits (e.g. 'IWGRP | IWOTH').
+
+Default value: `undef`
+
+##### <a name="-keepalived--global_defs--json_version"></a>`json_version`
+
+Data type: `Optional[Integer[1,2]]`
+
+version of the json generated when receive JSON signal
 
 Default value: `undef`
 
