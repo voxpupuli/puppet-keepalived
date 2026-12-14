@@ -4,6 +4,22 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v6.4.0](https://github.com/voxpupuli/puppet-keepalived/tree/v6.4.0) (2026-12-14)
+
+[Full Changelog](https://github.com/voxpupuli/puppet-keepalived/compare/v6.3.0...v6.4.0)
+
+**Implemented enhancements:**
+
+- add global\_defs json\_version parameter [\#395](https://github.com/voxpupuli/puppet-keepalived/pull/395) ([trefzer](https://github.com/trefzer))
+
+**Fixed bugs:**
+
+- Fix lvs\_virtual\_server template when using fwmark [\#394](https://github.com/voxpupuli/puppet-keepalived/pull/394) ([nvergottini](https://github.com/nvergottini))
+
+**Merged pull requests:**
+
+- README: remove redundant interface from `track_interface` [\#391](https://github.com/voxpupuli/puppet-keepalived/pull/391) ([kenyon](https://github.com/kenyon))
+
 ## [v6.3.0](https://github.com/voxpupuli/puppet-keepalived/tree/v6.3.0) (2026-10-12)
 
 [Full Changelog](https://github.com/voxpupuli/puppet-keepalived/compare/v6.2.0...v6.3.0)
